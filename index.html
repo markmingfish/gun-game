@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>Unity Arena — 3D FPS 人机对战</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- HUD -->
+<div id="hud">
+  <div id="topbar">
+    <div class="hud-item"><span class="hud-label">生命</span><span id="hp">100</span></div>
+    <div class="hud-item"><span class="hud-label">击杀</span><span id="kills">0</span></div>
+    <div class="hud-item"><span class="hud-label">敌人</span><span id="enemies">5</span></div>
+    <div class="hud-item"><span class="hud-label">弹药</span><span id="ammo">30 / 120</span></div>
+  </div>
+  <div id="crosshair"></div>
+  <div id="hitmarker"></div>
+  <div id="damage-vignette"></div>
+</div>
+
+<!-- 主菜单 -->
+<div id="menu" class="overlay">
+  <h1>UNITY ARENA</h1>
+  <p>3D 第一人称射击 · 机器人人机对战</p>
+  <ul class="help">
+    <li>WASD 移动 · 鼠标瞄准 · 空格跳跃</li>
+    <li>左键开火 · R 键换弹</li>
+    <li>击杀全部 5 个机器人获得胜利</li>
+    <li>ESC 释放鼠标</li>
+  </ul>
+  <button id="startBtn">开始游戏</button>
+</div>
+
+<!-- 结算界面 -->
+<div id="end-screen" class="overlay hidden">
+  <h1 id="end-title">胜利</h1>
+  <p id="end-desc"></p>
+  <button id="restartBtn">重新开始</button>
+</div>
+
+<div id="hint" class="hint hidden">点击画面锁定鼠标，按 ESC 释放鼠标</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/enemy.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
